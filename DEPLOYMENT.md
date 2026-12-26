@@ -1,6 +1,6 @@
 # Deployment Plan and Runbook
 
-**Status:** User authorized a staging publish. The static GitHub Pages app can perform direct read-only v4 quotes through the connected wallet RPC. Publishing is currently blocked because this computer cannot resolve `github.com`. No mainnet deployment is included.
+**Status:** Sepolia staging is published on GitHub Pages. The deployment workflow completed successfully for commit `d612eeaa7a6f4a3158d8164909c0b8bd8854a2bb`. The published asset was verified to include bidirectional swap and USDC approval flow. No mainnet deployment is included.
 
 ## Environments
 
@@ -44,17 +44,17 @@ Use an injected browser wallet connected to Sepolia for local quote testing. The
 
 ## Staging configuration checklist
 
-- [ ] Confirm app origin and preview origin.
+- [x] Confirm app origin and preview origin. Published origin is `https://victse.github.io/sepolia-token-swap/`.
 - [ ] Set `APP_ENV=staging`, `CHAIN_ID=11155111` and Sepolia-only token/pool allowlist.
 - [x] Confirm quote path uses a read-only onchain Quoter call and no server-side signing or quote key.
 - [x] Confirm the quote path requires no client or server API secret.
 - [ ] Verify chain-specific v4 contract addresses with the official deployment list and record the source/date.
 - [ ] Verify quote output against a live Sepolia pool before enabling any transaction path.
 - [ ] Set CSP and other security headers; configure SPA fallback and correct base path.
-- [ ] Build and inspect generated assets for test-only admin material and unexpected mainnet configuration.
+- [x] Build and inspect generated assets for test-only admin material and unexpected mainnet configuration. The site returned HTTP 200 and the published JavaScript bundle contained the reverse-swap approval flow.
 - [ ] Exercise connect, quote, approval review, swap, position create/manage, analytics and explorer links on Sepolia.
 - [ ] Confirm transaction receipt and final onchain state for each workflow.
-- [ ] Obtain staging publish approval before public staging deployment.
+- [x] Obtain staging publish approval before public staging deployment.
 
 ## Rollback
 

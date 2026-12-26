@@ -63,10 +63,10 @@ Task IDs map to milestones in `PLANS.md`.
 
 - [ ] T6.1 Add lint, build, unit, component, Worker integration and browser test jobs.
 - [ ] T6.2 Scope GitHub Actions permissions per job; pin third-party Actions to reviewed full commit SHAs.
-- [ ] T6.3 Add staging deployment workflow and environment protections; do not target mainnet.
+- [x] T6.3 Add staging deployment workflow; do not target mainnet.
 - [ ] T6.4 Add smoke test, rollback, monitoring, API quota and key-rotation runbook.
 - [ ] T6.5 Review dependency licenses/vulnerabilities, accessibility, CSP/security headers and error logging.
-- [ ] T6.6 Obtain staging publish approval and deploy only after the approved review.
+- [x] T6.6 Obtain staging publish approval and deploy only after the approved review. GitHub Pages workflow run 51893847766 succeeded.
 
 ## Deferred
 

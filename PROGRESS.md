@@ -4,7 +4,7 @@
 
 **Phase:** M3 Sepolia swap execution.  
 **Implementation:** Wallet foundation, direct Quoter calls and bidirectional ETH/USDC execution are implemented locally. Live pool/browser verification remains open.  
-**Approval:** User approved Sepolia staging and clarified quotes must reflect the pool's current coin/liquidity state. Mainnet remains outside approval. The GitHub Pages publish is blocked because this computer cannot resolve `github.com`.
+**Approval:** User approved Sepolia staging and clarified quotes must reflect the pool's current coin/liquidity state. Mainnet remains outside approval. GitHub Pages staging has been published successfully.
 
 ## Completed
 
@@ -26,10 +26,11 @@
 - Changed the first quote pair to native Sepolia ETH/USDC after the user showed available test ETH. Native ETH is represented by the zero address in the v4 PoolKey. Quotes probe standard fee tiers with no hooks. This pair's actual Sepolia v4 pool availability and liquidity have not been verified from this environment.
 - If no quote appears, the pair may lack a matching initialized/liquid standard pool, or the connected wallet's RPC may reject the call. Creating/seeding liquidity is still unimplemented.
 - No live Sepolia transaction was submitted or verified in this session.
+- Published staging at `https://victse.github.io/sepolia-token-swap/`. GitHub Actions run `51893847766` completed successfully for commit `d612eeaa7a6f4a3158d8164909c0b8bd8854a2bb`. The site returned HTTP 200 and the deployed JavaScript bundle was checked for the reverse swap flow.
 - The quote UI currently shows output, pool fee and minimum received. Price impact, transaction gas and quote-age display remain open.
 - npm registry DNS still fails with `ENOTFOUND`. The transaction path uses no added dependencies. Local checks pass, but live Router simulation and wallet transaction verification remain outstanding.
 - Browser-wallet live quote verification is not available in this environment. The manual verification can be performed in the user's local browser with the connected Sepolia wallet.
-- GitHub remote access also failed with DNS resolution, so the authorized GitHub Pages publish was not triggered.
+- A live Sepolia smoke test remains outstanding. The app does not submit any transactions automatically.
 - The Graph v4 Sepolia indexing freshness still needs a live query before analytics implementation.
 
 ## Open gates
@@ -38,7 +39,7 @@
 2. Complete quote-age, price-impact and gas-estimate UX with accurate derivations.
 3. Add integration coverage for approval and swap sequencing, including wallet rejection and receipt timeouts.
 4. Verify the Sepolia v4 data source before analytics implementation.
-5. Restore GitHub access to publish staging. No paid service or mainnet is authorized.
+5. Mainnet remains outside the approved scope.
 
 ## Next action
 
